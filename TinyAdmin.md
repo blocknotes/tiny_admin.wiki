@@ -1,1 +1,0 @@
-TinyAdmin Wiki
