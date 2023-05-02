@@ -12,7 +12,8 @@ And the list of scripts to load before the body tag closing. Sample:
 
 ```yml
 scripts:
-  - src: /js/bootstrap.bundle.min.js
+  - src: https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js
+  - src: https://cdn.jsdelivr.net/npm/chart.js
 ```
 
 To setup some inline styles:
