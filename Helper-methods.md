@@ -1,4 +1,4 @@
-An support class can be provided for helper methods used to present the field values. Sample:
+A support class can be provided for helper methods used to present the field values. Sample:
 
 ```yml
 helper_class: AdminUtils
