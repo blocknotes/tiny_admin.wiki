@@ -35,3 +35,41 @@ sections:
         - published
         - author_id
 ```
+
+## Index keys
+
+- `sort` (Array): list of sorting rules (ex. `name ASC`)
+- `pagination` (Integer): max number of records to paginate the list of items
+- `attributes` (Array): list of fields to expose (see below)
+- `filters` (Array): list of filters (see below)
+
+### attributes
+
+Every element of the attributes array can be:
+
+- a string with the field (ex. `created_at`)
+- a hash with a single element: `field: transform_method` (es. `first_name: upcase`)
+- a hash with more options, ex.
+
+```yml
+  - field: author_id
+    header: The author
+    link_to: authors
+    call: author, name
+```
+
+### filters
+
+Every element of the filters array can be:
+
+- a string with the field (ex. `title`)
+- a hash with more options, ex.
+
+```yml
+  - field: state
+    type: select
+    values:
+      - available
+      - unavailable
+      - arriving
+```
