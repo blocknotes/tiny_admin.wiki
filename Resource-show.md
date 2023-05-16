@@ -22,4 +22,24 @@ sections:
         - state: downcase
         - position: format, %f
         - created_at: strftime, %Y%m%d %H:%M
+      widgets:
+        - Admin::PopularAuthorsWidget
+```
+
+## Show keys
+
+- `attributes` (Array): list of fields to expose
+- `widgets` (Array): list of widgets (as classes) to show at the bottom of the page
+
+### attributes
+
+Every element of the attributes array can be:
+
+- a string with the field (ex. created_at)
+- a hash with a single element: field: transform_method (es. first_name: upcase)
+- a hash with more options, ex.
+
+```yml
+  - field: customer_id
+    link_to: customers
 ```
