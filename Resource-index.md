@@ -24,9 +24,6 @@ sections:
           options: value_class
         - position: round, 1
         - created_at: strftime, %Y%m%d %H:%M
-      links:
-        - show
-        - csv_export
       filters:
         - title
         - field: state
@@ -37,6 +34,11 @@ sections:
             - arriving
         - published
         - author_id
+      links:
+        - show
+        - csv_export
+      widgets:
+        - Admin::RankedPostsWidget
 ```
 
 ## Index keys
@@ -44,8 +46,9 @@ sections:
 - `sort` (Array): list of sorting rules (ex. `name ASC`)
 - `pagination` (Integer): max number of records to paginate the list of items
 - `attributes` (Array): list of fields to expose (see below)
-- `links` (Array): list of custom actions to show for each item in the list (as last column)
 - `filters` (Array): list of filters (see below)
+- `links` (Array): list of custom actions to show for each item in the list (as last column)
+- `widgets` (Array): list of widgets (as classes) to show at the bottom of the page
 
 ### attributes
 
