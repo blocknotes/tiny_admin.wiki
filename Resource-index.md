@@ -1,6 +1,6 @@
 A resource index page expose a list of items extracted using a [Repository](https://github.com/blocknotes/tiny_admin/wiki/Repository).
 
-Here is an example:
+Here is an example (check the `index` key):
 
 ```yml
 sections:
@@ -34,18 +34,4 @@ sections:
             - arriving
         - published
         - author_id
-    show:
-      attributes:
-        - id
-        - title: downcase
-        - description
-        - field: author_id
-          header: The author
-          link_to: authors
-          call: author, name
-        - category: upcase
-        - published
-        - state: downcase
-        - position: format, %f
-        - created_at: strftime, %Y%m%d %H:%M
 ```
